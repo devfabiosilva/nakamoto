@@ -1,7 +1,8 @@
 # Changelog
 _nakamoto_ changelogs
 
-## [0.1.10] - TODO
+## [0.1.10] - 2026-12-16
+- Update OpenSSL version 4.1.0 => [4.1.1](https://github.com/openssl/openssl/releases#release-openssl-4.1.1) ✔️
 
 ## [0.1.9] - 2026-10-26
 - Update OpenSSL version 4.0.3 => [4.1.0](https://github.com/openssl/openssl/releases#release-openssl-4.1.0) ✔️
